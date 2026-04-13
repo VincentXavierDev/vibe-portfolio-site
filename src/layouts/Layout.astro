@@ -31,5 +31,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body class="min-h-screen flex flex-col">
     <slot />
+    <script>
+      import "../scripts/scrollAnimate.ts";
+    </script>
   </body>
 </html>

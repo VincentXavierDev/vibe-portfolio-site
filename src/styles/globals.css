@@ -1,8 +1,20 @@
+@import "animate.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Hide scroll-reveal targets until Animate.css runs (honors reduced motion in scrollAnimate.ts + below). */
+@media (prefers-reduced-motion: no-preference) {
+  [data-animate]:not(.animate__animated) {
+    opacity: 0;
+  }
+}
+
 @layer base {
+  :root {
+    --animate-duration: 0.85s;
+  }
   html {
     @apply scroll-smooth;
   }
