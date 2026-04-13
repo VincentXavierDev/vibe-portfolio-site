@@ -1,0 +1,52 @@
+---
+interface Props {
+  id?: string;
+  heading?: string;
+  description?: string;
+}
+
+const {
+  id = "newsletter",
+  heading = "Weekly newsletter",
+  description = "PLACEHOLDER: Short line about what subscribers get. Connect your ESP or form backend later.",
+} = Astro.props;
+---
+
+<section
+  id={id}
+  class="rounded-none border-2 border-black bg-white p-8 md:p-10"
+  aria-labelledby={`${id}-heading`}
+>
+  <h2
+    id={`${id}-heading`}
+    class="font-display text-3xl uppercase tracking-tight text-black md:text-4xl"
+  >
+    {heading}
+  </h2>
+  <p class="mt-4 max-w-2xl text-base leading-relaxed text-black">
+    {description}
+  </p>
+  <!-- PLACEHOLDER: add action/method when you wire up ConvertKit, Basin, etc. -->
+  <form class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-stretch" novalidate>
+    <label class="sr-only" for={`${id}-email`}>Email address</label>
+    <input
+      id={`${id}-email`}
+      name="email"
+      type="email"
+      autocomplete="email"
+      inputmode="email"
+      required
+      placeholder="you@example.com"
+      class="min-h-[3rem] flex-1 border-2 border-black bg-white px-4 text-base text-black placeholder:text-black/40 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2"
+    />
+    <button
+      type="submit"
+      class="min-h-[3rem] border-2 border-black bg-accent px-8 font-display text-lg uppercase tracking-wide text-white transition-colors hover:bg-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+    >
+      Subscribe
+    </button>
+  </form>
+  <p class="mt-4 text-sm text-black/70">
+    PLACEHOLDER: No backend yet—hook up your newsletter provider when ready.
+  </p>
+</section>

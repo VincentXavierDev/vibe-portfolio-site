@@ -1,0 +1,55 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import NewsletterForm from "../components/NewsletterForm.astro";
+---
+
+<Layout
+  title="About — Pete McPherson (placeholder)"
+  description="PLACEHOLDER: Meta description for the About page. Summarize your story in ~155 characters."
+>
+  <Header />
+  <main id="main-content" class="flex-1">
+    <article class="mx-auto max-w-content px-6 py-12 md:px-8 md:py-16">
+      <h1
+        class="font-display text-5xl uppercase leading-none tracking-tight text-black sm:text-6xl"
+      >
+        About
+      </h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-black">
+        PLACEHOLDER: Opening paragraph — your story in a few sentences. This is temporary copy only.
+      </p>
+
+      <div class="mt-12 space-y-8 text-base leading-relaxed text-black md:text-lg">
+        <h2 class="font-display text-2xl uppercase tracking-tight text-black">
+          PLACEHOLDER: Background
+        </h2>
+        <p>
+          PLACEHOLDER: Second paragraph. Education, career path, or what you’re known for — replace
+          with real details.
+        </p>
+        <p>
+          PLACEHOLDER: Third paragraph. Values, what you’re working on now, or how you help people.
+        </p>
+        <h2 class="font-display text-2xl uppercase tracking-tight text-black">
+          PLACEHOLDER: Highlights
+        </h2>
+        <ul class="list-inside list-disc space-y-3 marker:text-accent">
+          <li>PLACEHOLDER: Bullet one — award, metric, or milestone.</li>
+          <li>PLACEHOLDER: Bullet two — media, speaking, or product.</li>
+          <li>PLACEHOLDER: Bullet three — community or project.</li>
+        </ul>
+      </div>
+
+      <div class="mt-20 max-w-xl border-t-2 border-black pt-16">
+        <NewsletterForm
+          id="about-newsletter"
+          heading="Stay in the loop"
+          description="PLACEHOLDER: Invite readers to subscribe before they leave the About page."
+        />
+      </div>
+    </article>
+  </main>
+  <Footer />
+</Layout>

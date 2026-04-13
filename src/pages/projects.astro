@@ -1,0 +1,61 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import NewsletterForm from "../components/NewsletterForm.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+
+const projects = [
+  {
+    title: "PLACEHOLDER: Project Alpha",
+    description:
+      "PLACEHOLDER: One or two sentences about the project, stack, and outcome. Replace with real copy.",
+    href: "#",
+  },
+  {
+    title: "PLACEHOLDER: Project Beta",
+    description:
+      "PLACEHOLDER: Short blurb. Link out to case study, repo, or live site when you have URLs.",
+    href: "#",
+  },
+  {
+    title: "PLACEHOLDER: Project Gamma",
+    description:
+      "PLACEHOLDER: Another project card. Duplicate or remove cards in projects.astro as needed.",
+    href: "#",
+  },
+];
+---
+
+<Layout
+  title="Projects — Pete McPherson (placeholder)"
+  description="PLACEHOLDER: Meta description listing the kind of work you showcase. Edit for SEO."
+>
+  <Header />
+  <main id="main-content" class="flex-1">
+    <section class="mx-auto max-w-content px-6 py-12 md:px-8 md:py-16">
+      <h1
+        class="font-display text-5xl uppercase leading-none tracking-tight text-black sm:text-6xl"
+      >
+        Projects
+      </h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-black">
+        PLACEHOLDER: Intro to your work — themes, industries, or what visitors should know before
+        browsing.
+      </p>
+
+      <div class="mt-16 grid gap-8 md:grid-cols-2">
+        {projects.map((p) => <ProjectCard {...p} />)}
+      </div>
+
+      <div class="mt-20 max-w-xl border-t-2 border-black pt-16">
+        <NewsletterForm
+          id="projects-newsletter"
+          heading="Newsletter"
+          description="PLACEHOLDER: Final CTA — subscribe for updates on new projects and writing."
+        />
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>
